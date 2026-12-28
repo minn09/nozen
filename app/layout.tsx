@@ -20,8 +20,8 @@ const mono = Geist_Mono({
 
 export const metadata: Metadata = {
 	title: {
-		default: "Mi Diario Personal",
-		template: "%s | Mi Diario",
+		default: "Nozen",
+		template: "%s | Nozen",
 	},
 	description:
 		"Tu espacio personal para reflexionar, escribir y hacer seguimiento de tu bienestar emocional día a día.",
@@ -34,15 +34,15 @@ export const metadata: Metadata = {
 		"escritura",
 		"mood tracker",
 	],
-	authors: [{ name: "Mi Diario" }],
-	creator: "Mi Diario",
-	metadataBase: new URL("https://mi-diario.app"),
+	authors: [{ name: "Jonathan Huertas", url: "https://github.com/minn09" }],
+	creator: "Jonathan Huertas",
+	metadataBase: new URL("https://nozen-coral.vercel.app"),
 	openGraph: {
 		type: "website",
-		locale: "es_ES",
-		url: "https://mi-diario.app",
-		siteName: "Mi Diario Personal",
-		title: "Mi Diario Personal - Tu espacio de reflexión",
+		locale: "es_PE",
+		url: "https://nozen-coral.vercel.app",
+		siteName: "Nozen",
+		title: "Nozen - Tu espacio de reflexión",
 		description:
 			"Escribe, reflexiona y haz seguimiento de tu bienestar emocional cada día.",
 		images: [
@@ -50,13 +50,13 @@ export const metadata: Metadata = {
 				url: "/icon-light.svg",
 				width: 1200,
 				height: 630,
-				alt: "Mi Diario Personal",
+				alt: "Nozen",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Mi Diario Personal",
+		title: "Nozen",
 		description: "Tu espacio personal para reflexionar y escribir día a día.",
 		images: ["/icon-light.svg"],
 	},
