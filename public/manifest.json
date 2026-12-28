@@ -1,6 +1,6 @@
 {
-	"name": "Mi Diario Personal",
-	"short_name": "Mi Diario",
+	"name": "Nozen",
+	"short_name": "Nozen",
 	"description": "Tu espacio personal para reflexionar, escribir y hacer seguimiento de tu bienestar emocional día a día.",
 	"start_url": "/",
 	"display": "standalone",
